@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWSHOP | О Нас. Манифест</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">NEWSHOP</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-item">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav-item">КАТАЛОГ</a>
+            <a href="collections.html" class="nav-item">КОЛЛЕКЦИИ</a>
+            <a href="about.html" class="nav-item active">О НАС</a> 
+            <a href="#" class="cart-icon" id="open-cart-btn">🛒 <span class="cart-counter">0</span></a>
+        </nav>
+    </header>
+
+
+    <div class="modal-overlay" id="cart-modal">
+    <div class="cart-modal-content">
+        <h2>Ваша Корзина 🛒</h2>
+        <div id="cart-items-list">
+            <p class="empty-cart-message">Корзина пока пуста...</p>
+        </div>
+        <div class="cart-summary">
+            <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+        </div>
+        <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+        <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+    </div>
+</div>
+
+<div class="product-card" data-product-id="101" data-product-name="Smart-Jacket">
+    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button> 
+</div>
+
+    <main class="about-main">
+        
+        <section class="manifesto-hero">
+            <div class="manifesto-content">
+                <p class="tagline">ПРОЕКТИРУЙ СВОЮ РЕАЛЬНОСТЬ</p>
+                <h1>НАША МИССИЯ: ОТМЕНА ОБЫДЕННОГО</h1>
+                <p class="mission-text">
+                    NEWSHOP был создан в 2042 году как ответ на стагнацию моды. Мы не просто продаем одежду; мы предлагаем *носимые вычислительные системы*. Наша миссия — устранить границу между телом, технологией и окружающей средой, делая каждого пользователя активным участником цифрового мира.
+                </p>
+                <button class="cta-button large-cta glitch-on-hover">СМОТРЕТЬ ПРИНЦИПЫ</button>
+            </div>
+        </section>
+
+        <section class="core-principles">
+            <h2>КОДЕКС NEWSHOP</h2>
+            <div class="principles-grid">
+                
+                <div class="principle-card tech-style-1">
+                    <span class="icon">♻️</span>
+                    <h3>ПЕРЕРАБОТКА КОДА</h3>
+                    <p>100% наших материалов являются биоразлагаемыми или бесконечно перерабатываемыми. Мы строим будущее, не разрушая настоящее.</p>
+                </div>
+                
+                <div class="principle-card tech-style-2">
+                    <span class="icon">🔗</span>
+                    <h3>СЕТЕВАЯ ИНТЕГРАЦИЯ</h3>
+                    <p>Каждый продукт NEWSHOP имеет открытый API для подключения к любым системам: от вашей домашней сети до глобального метаверс-протокола.</p>
+                </div>
+                
+                <div class="principle-card tech-style-3">
+                    <span class="icon">🔋</span>
+                    <h3>АВТОНОМНОЕ ПИТАНИЕ</h3>
+                    <p>Вся наша одежда оснащена технологией сбора кинетической энергии, обеспечивая полную независимость от зарядных устройств.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="contact-hub">
+            <h2>СЕТЕВОЙ ХАБ (КОНТАКТЫ)</h2>
+            <div class="hub-info-block">
+                <p><strong>ШТАБ-КВАРТИРА:</strong></p>
+                <p>Башня "Элизиум", Сектор 7, Нео-Токио (только виртуальный доступ)</p>
+                
+                <p><strong>НЕЙРО-СВЯЗЬ:</strong></p>
+                <p>+998-NEWSHOP-ACCESS (только для голосовых команд)</p>
+
+                <p><strong>КАНАЛ ДЛЯ РАЗРАБОТЧИКОВ:</strong></p>
+                <p><a href="#">API.newshop.io/docs</a></p>
+            </div>
+            
+            <button class="cta-button">ЗАПРОСИТЬ NEURO-MEETING</button>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="cart-modal-content">
+            <h2>Ваша Корзина 🛒</h2>
+            <div id="cart-items-list">
+                <p class="empty-cart-message">Корзина пока пуста...</p>
+            </div>
+            <div class="cart-summary">
+                <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+            </div>
+            <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+            <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

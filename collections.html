@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWSHOP | Коллекции. Кинематографический Стиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">NEWSHOP</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-item">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav-item">КАТАЛОГ</a>
+            <a href="collections.html" class="nav-item active">КОЛЛЕКЦИИ</a> 
+            <a href="about.html" class="nav-item">О НАС</a>
+            <a href="#" class="cart-icon" id="open-cart-btn">🛒 <span class="cart-counter">0</span></a>
+        </nav>
+    </header>
+
+
+    <div class="modal-overlay" id="cart-modal">
+    <div class="cart-modal-content">
+        <h2>Ваша Корзина 🛒</h2>
+        <div id="cart-items-list">
+            <p class="empty-cart-message">Корзина пока пуста...</p>
+        </div>
+        <div class="cart-summary">
+            <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+        </div>
+        <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+        <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+    </div>
+</div>
+
+<div class="product-card" data-product-id="101" data-product-name="Smart-Jacket">
+    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button> 
+</div>
+
+    <main class="collection-main">
+        
+        <section class="collection-hero-section" id="cyberpunk-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-text-content">
+                <p class="tagline">НОВАЯ РЕАЛЬНОСТЬ. СЕГОДНЯ.</p>
+                <h1>КОЛЛЕКЦИЯ "CYBERPUNK GLITCH"</h1>
+                <p class="description">Синтез аналогового бунта и цифрового совершенства. Одежда, реагирующая на ваш пульс и сетевой трафик.</p>
+                <button class="cta-button large-cta view-collection-btn">СМОТРЕТЬ ПРОДУКТЫ</button>
+            </div>
+        </section>
+
+        <section class="collection-manifesto">
+            <h2>МАНИФЕСТ GLITCH</h2>
+            <div class="manifesto-grid">
+                <div class="manifesto-point">
+                    <span class="manifesto-icon">💡</span>
+                    <h3>ИНТЕЛЛЕКТУАЛЬНЫЕ ТКАНИ</h3>
+                    <p>Самовосстанавливающиеся материалы. Ваша куртка – это ваш щит и ваша сеть.</p>
+                </div>
+                <div class="manifesto-point">
+                    <span class="manifesto-icon">⚡</span>
+                    <h3>ЭНЕРГИЯ ГОРОДА</h3>
+                    <p>Ткань собирает кинетическую энергию движения, питая встроенные дисплеи и сенсоры.</p>
+                </div>
+                <div class="manifesto-point">
+                    <span class="manifesto-icon">📡</span>
+                    <h3>НЕЙРО-КОММУНИКАЦИЯ</h3>
+                    <p>Интеграция с Neuro-Link 4.0. Одежда, которая чувствует ваше настроение и отражает его цветом.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="collection-products">
+            <h2>КЛЮЧЕВЫЕ ЭЛЕМЕНТЫ</h2>
+            <div class="products-grid">
+                
+                <div class="product-card" data-product-id="201" data-product-name="Holo-Trench">
+                    <div class="product-image-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn7Jwmp76ihhO2SAJ0XO2c5jtV9c5qGIf0QQ&s" alt="Holo-Trenchcoat">
+                        <div class="tech-overlay">ГЕНЕРАЦИЯ ГОЛОГРАММ</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HOLO-TRENCHCOAT V-9</h3>
+                        <p class="product-slogan">Прячьтесь на виду. Активный маскировочный паттерн.</p>
+                        <div class="price-rating">
+                            <span class="product-price">1499 ⚡</span>
+                            <span class="product-rating">⭐ 4.9</span>
+                        </div>
+                        <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-product-id="202" data-product-name="Glitch-Pants">
+                    <div class="product-image-container">
+                        <img src="https://nakedcph.com/cdn/shop/files/NP3060004_1.jpg?v=1753261206" alt="Glitch-Pants">
+                        <div class="tech-overlay">МЕНЯЕТ ЦВЕТ ОТ ИНТЕРФЕЙСА</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">GLITCH-PANTS 1.1</h3>
+                        <p class="product-slogan">Полная защита от сканирования и считывания данных.</p>
+                        <div class="price-rating">
+                            <span class="product-price">750 ⚡</span>
+                            <span class="product-rating">⭐ 4.6</span>
+                        </div>
+                        <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button>
+                    </div>
+                </div>
+                
+                </div>
+        </section>
+
+        <section class="preorder-cta">
+            <h2>БУДУЩЕЕ ДОСТУПНО СЕЙЧАС</h2>
+            <p>Первые 500 единиц коллекции "CYBERPUNK GLITCH" будут отправлены в режиме "early access".</p>
+            <button class="cta-button large-cta">ПРЕДЗАКАЗАТЬ КОЛЛЕКЦИЮ</button>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="cart-modal-content">
+            <h2>Ваша Корзина 🛒</h2>
+            <div id="cart-items-list">
+                <p class="empty-cart-message">Корзина пока пуста...</p>
+            </div>
+            <div class="cart-summary">
+                <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+            </div>
+            <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+            <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

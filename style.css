@@ -1,0 +1,800 @@
+/* Переменные для легкой смены цветов */
+:root {
+    --bg-color: #0d0d1f; /* Очень темный, почти черный */
+    --neon-color: #00ffff; /* Неоновый голубой */
+    --font-family: 'Arial', sans-serif; /* В идеале - футуристический шрифт, например 'Orbitron' */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #f0f0f0;
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Избегаем горизонтального скролла */
+}
+
+/* Стили для Шапки */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid rgba(0, 255, 255, 0.1); /* Тонкая неоновая линия */
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--neon-color);
+    text-shadow: 0 0 5px var(--neon-color); /* Эффект свечения логотипа */
+}
+
+.nav a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: var(--neon-color);
+}
+
+/* Секция HERO */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    position: relative;
+    padding: 0 50px;
+}
+
+.hero-content {
+    z-index: 10;
+    text-align: left;
+    max-width: 500px;
+    margin-right: 50px;
+    opacity: 0; /* Для начальной анимации появления */
+    animation: fadeIn 1s forwards 0.5s;
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.cta-button {
+    background: none;
+    color: var(--neon-color);
+    border: 2px solid var(--neon-color);
+    padding: 12px 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.cta-button:hover {
+    background-color: var(--neon-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 20px var(--neon-color);
+}
+
+/* --- Анимация Голограммы --- */
+
+.hologram-container {
+    width: 400px;
+    height: 400px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-model {
+    width: 100%;
+    height: 100%;
+    background: url('product-placeholder.png') center / contain no-repeat; /* Замени на изображение своего продукта */
+    opacity: 0.8;
+    animation: pulseGlow 4s infinite alternate, rotate3D 15s linear infinite;
+    transform-style: preserve-3d; /* Важно для 3D эффектов */
+}
+
+/* Неоновое свечение */
+.hologram-glow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 40px var(--neon-color), 0 0 80px rgba(0, 255, 255, 0.5);
+    opacity: 0.4;
+    animation: pulseGlow 4s infinite alternate;
+}
+
+/* Линия сканирования */
+.hologram-scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to right, transparent, var(--neon-color), transparent);
+    animation: scanLine 2s linear infinite;
+    box-shadow: 0 0 10px var(--neon-color);
+}
+
+/* Ключевые кадры */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes pulseGlow {
+    from { opacity: 0.4; }
+    to { opacity: 0.7; }
+}
+
+@keyframes rotate3D {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
+
+@keyframes scanLine {
+    0% { top: 0; }
+    100% { top: 100%; } /* Движение сверху вниз */
+}
+/* Глитч-эффект */
+.glitch {
+    position: relative;
+    /* Убери transition, чтобы эффект был мгновенным */
+    animation: glitch-anim 0.1s steps(2, end) infinite alternate; 
+    text-shadow: 2px 2px #ff00ff, -2px -2px #00ffff; /* Неоновые тени */
+}
+
+@keyframes glitch-anim {
+    0% {
+        transform: translate(0);
+        text-shadow: 2px 2px #ff00ff, -2px -2px #00ffff;
+    }
+    20% {
+        transform: translate(-3px, 3px);
+    }
+    40% {
+        transform: translate(-3px, -3px);
+        text-shadow: -2px -2px #ff00ff, 2px 2px #00ffff;
+    }
+    60% {
+        transform: translate(3px, 3px);
+    }
+    80% {
+        transform: translate(3px, -3px);
+        text-shadow: 3px 3px #ff00ff, -3px -3px #00ffff;
+    }
+    100% {
+        transform: translate(0);
+    }
+}
+
+
+/* --- Глобальные Стили и Переменные --- */
+:root {
+    --bg-color: #0d0d1f; /* Очень темный, футуристический фон */
+    --neon-color: #00ffff; /* Неоновый голубой */
+    --accent-color: #ff00ff; /* Неоновый акцент для глитча */
+    --font-family: 'Arial', sans-serif; /* Замените на футуристический шрифт, если есть */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #f0f0f0;
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* --- ШАПКА и НАВИГАЦИЯ --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--neon-color);
+    text-shadow: 0 0 5px var(--neon-color);
+}
+
+.nav a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: color 0.3s;
+}
+
+.nav a:hover, .nav a.active {
+    color: var(--neon-color);
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 1.2em;
+}
+
+.cart-counter {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7em;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* --- ОСНОВНОЙ КОНТЕНТ (КАТАЛОГ) --- */
+.catalog-main {
+    padding: 20px 50px;
+}
+
+.catalog-header {
+    text-align: center;
+    padding: 50px 0 30px;
+    border-bottom: 1px solid rgba(0, 255, 255, 0.1);
+    margin-bottom: 30px;
+}
+
+.catalog-header h1 {
+    color: var(--neon-color);
+    font-size: 3em;
+}
+
+/* --- Панель Управления (Фильтры/Сортировка) --- */
+.controls-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Для адаптивности */
+}
+
+.filter-group span, .sort-group label {
+    color: #cccccc;
+    margin-right: 15px;
+    font-size: 0.9em;
+}
+
+.filter-btn {
+    background: none;
+    color: #888;
+    border: 1px solid #333;
+    padding: 8px 15px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    color: var(--neon-color);
+    border-color: var(--neon-color);
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.sort-select {
+    background-color: #1a1a30;
+    color: #f0f0f0;
+    border: 1px solid #333;
+    padding: 8px;
+}
+
+/* --- Сетка Товаров (Грид) --- */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+/* --- Карточка Товара --- */
+.product-card {
+    background-color: #1a1a30;
+    border: 1px solid #333;
+    transition: all 0.4s;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 0 rgba(0, 255, 255, 0.0);
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--neon-color);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
+
+.product-image-container {
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+.tech-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    color: var(--neon-color);
+    padding: 5px;
+    text-align: center;
+    font-size: 0.8em;
+    transform: translateY(100%); 
+    transition: transform 0.3s ease-out;
+}
+
+.product-card:hover .tech-overlay {
+    transform: translateY(0); 
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-title {
+    font-size: 1.3em;
+    color: var(--neon-color);
+    margin: 5px 0;
+}
+
+.product-slogan {
+    color: #999;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+    min-height: 30px;
+}
+
+.price-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--neon-color);
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.3);
+}
+
+.product-rating {
+    color: gold;
+}
+
+.cta-button {
+    background: none;
+    color: var(--neon-color);
+    border: 2px solid var(--neon-color);
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cta-button:hover {
+    background-color: var(--neon-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 20px var(--neon-color);
+}
+
+/* --- Финальный CTA в Каталоге --- */
+.final-cta {
+    text-align: center;
+    padding: 80px 0;
+    margin-top: 50px;
+}
+
+.final-cta h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.large-cta {
+    padding: 15px 40px;
+    font-size: 1.2em;
+}
+
+/* --- Стили для Модального Окна Корзины --- */
+.modal-overlay {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.cart-modal-content {
+    background-color: var(--bg-color);
+    border: 1px solid var(--neon-color);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 5px;
+    position: relative;
+    animation: modal-fade-in 0.3s ease-out;
+}
+
+.cart-modal-content h2 {
+    color: var(--neon-color);
+    border-bottom: 2px solid rgba(0, 255, 255, 0.2);
+    padding-bottom: 10px;
+}
+
+#cart-items-list {
+    margin: 20px 0;
+    min-height: 50px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+.item-price, .cart-summary {
+    color: var(--neon-color);
+}
+
+.cart-summary {
+    text-align: right;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #cccccc;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+@keyframes modal-fade-in {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+img{
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+/* --- Стили для Страницы Коллекции --- */
+
+.collection-main {
+    padding: 0; /* Убираем отступы, чтобы HERO занимал всю ширину */
+}
+
+/* Секция HERO Коллекции */
+#cyberpunk-hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    
+    /* Замените на свое изображение (или видео) */
+    background: url('assets/cyberpunk-city-bg.jpg') center center no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Темный полупрозрачный слой для лучшей читаемости текста */
+    background: rgba(0, 0, 0, 0.7); 
+    /* ОФИГЕННЫЙ ЭФФЕКТ: Легкий неоновый градиент по краям */
+    box-shadow: inset 0 0 200px rgba(0, 255, 255, 0.2);
+}
+
+.hero-text-content {
+    z-index: 10;
+    color: #fff;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-text-content .tagline {
+    color: var(--neon-color);
+    font-size: 1.2em;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.hero-text-content h1 {
+    font-size: 5em;
+    margin: 10px 0 20px;
+    text-shadow: 0 0 10px var(--neon-color), 0 0 20px rgba(255, 0, 255, 0.5); /* Двойное неоновое свечение */
+}
+
+.hero-text-content .description {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.view-collection-btn {
+    /* Наследует стили cta-button, но может иметь свой уникальный эффект */
+    animation: pulse 2s infinite; /* Анимация пульсации для привлечения внимания */
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 10px var(--neon-color); }
+    50% { transform: scale(1.02); box-shadow: 0 0 20px var(--neon-color); }
+    100% { transform: scale(1); box-shadow: 0 0 10px var(--neon-color); }
+}
+
+/* Секция МАНИФЕСТА */
+.collection-manifesto {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.collection-manifesto h2 {
+    color: #fff;
+    margin-bottom: 60px;
+    font-size: 2.5em;
+}
+
+.manifesto-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.manifesto-point {
+    flex: 1;
+    max-width: 300px;
+    padding: 20px;
+    border: 1px solid rgba(0, 255, 255, 0.1);
+    background-color: #1a1a30;
+    transition: transform 0.3s;
+}
+
+.manifesto-point:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+}
+
+.manifesto-icon {
+    display: block;
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--neon-color);
+}
+
+/* Секция ПРОДУКТОВ Коллекции (использует стили .products-grid и .product-card из каталога) */
+.collection-products {
+    padding: 50px;
+    text-align: center;
+}
+
+.collection-products h2 {
+    color: var(--neon-color);
+    margin-bottom: 40px;
+    font-size: 2em;
+}
+
+/* Секция ПРЕДЗАКАЗА (Preorder CTA) */
+.preorder-cta {
+    text-align: center;
+    padding: 80px 50px;
+    background-color: #1a1a30;
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.preorder-cta h2 {
+    font-size: 2.5em;
+    color: #fff;
+}
+
+.preorder-cta p {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+/* --- Стили для Страницы "О НАС" --- */
+
+.about-main {
+    padding: 0; 
+}
+
+/* Секция 1: HERO Манифеста */
+.manifesto-hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    
+    /* Добавляем паттерн или фон для эффекта "базы данных" */
+    background: linear-gradient(180deg, #1a1a30 0%, #0d0d1f 100%);
+    border-bottom: 5px solid var(--neon-color); /* Жирная неоновая граница */
+}
+
+.manifesto-content {
+    max-width: 900px;
+}
+
+.manifesto-hero .tagline {
+    color: var(--accent-color); /* Фиолетовый акцент */
+    font-size: 1.1em;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.manifesto-hero h1 {
+    font-size: 4.5em;
+    margin: 20px 0 30px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.mission-text {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+/* Секция 2: Принципы */
+.core-principles {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.core-principles h2 {
+    color: var(--neon-color);
+    font-size: 2.5em;
+    margin-bottom: 60px;
+}
+
+.principles-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.principle-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 30px;
+    background-color: #1a1a30;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s;
+}
+
+.principle-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+}
+
+.principle-card h3 {
+    color: var(--neon-color);
+    margin: 15px 0;
+    font-size: 1.5em;
+}
+
+.principle-card .icon {
+    display: block;
+    font-size: 3em;
+    color: var(--accent-color);
+}
+
+/* Секция 3: Контакты/Хаб */
+.contact-hub {
+    padding: 80px 50px;
+    background-color: #1a1a30;
+    text-align: center;
+    border-top: 1px solid var(--neon-color);
+}
+
+.contact-hub h2 {
+    color: #fff;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.hub-info-block {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    text-align: left;
+    padding: 30px;
+    border: 1px dashed var(--neon-color);
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hub-info-block p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.hub-info-block strong {
+    color: var(--neon-color);
+}
+
+.hub-info-block a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+img{
+    width: 90%;
+    height: 90%;
+    margin-left: 70px;
+}
+
+
+

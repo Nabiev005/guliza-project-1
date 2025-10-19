@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWSHOP | Каталог. Эволюция Одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">NEWSHOP</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-item">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav-item active">КАТАЛОГ</a>
+            <a href="collections.html" class="nav-item">КОЛЛЕКЦИИ</a>
+            <a href="about.html" class="nav-item">О НАС</a>
+            <a href="#" class="cart-icon" id="open-cart-btn">🛒 <span class="cart-counter">0</span></a>
+        </nav>
+    </header>
+
+
+    <div class="modal-overlay" id="cart-modal">
+    <div class="cart-modal-content">
+        <h2>Ваша Корзина 🛒</h2>
+        <div id="cart-items-list">
+            <p class="empty-cart-message">Корзина пока пуста...</p>
+        </div>
+        <div class="cart-summary">
+            <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+        </div>
+        <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+        <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+    </div>
+</div>
+
+<div class="product-card" data-product-id="101" data-product-name="Smart-Jacket">
+    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button> 
+</div>
+
+    <main class="catalog-main">
+        
+        <section class="catalog-header">
+            <h1>КАТАЛОГ. ЭВОЛЮЦИЯ ОДЕЖДЫ</h1>
+            <p>Исследуйте полную линейку продуктов. Каждый элемент создан, чтобы изменить ваше взаимодействие с миром.</p>
+        </section>
+
+        <section class="controls-bar">
+            
+            <div class="filter-group">
+                <span>ФИЛЬТР ПО ТЕХНОЛОГИИ:</span>
+                <button class="filter-btn active">ВСЕ</button>
+                <button class="filter-btn">КЛИМАТ-КОНТРОЛЬ</button>
+                <button class="filter-btn">HOLO-ПРОЕКЦИЯ</button>
+                <button class="filter-btn">НЕЙРО-ИНТЕГРАЦИЯ</button>
+            </div>
+            
+            <div class="sort-group">
+                <label for="sort-select">СОРТИРОВАТЬ:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="newest">ПО НОВИЗНЕ (Искусственный Интеллект)</option>
+                    <option value="energy">ПО ЭНЕРГОЭФФЕКТИВНОСТИ</option>
+                    <option value="price-asc">ПО ЦЕНЕ (Мин.)</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="products-grid">
+            
+
+                <div class="product-info">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJz5IsIcjHk0wBR_-GsQiELTjMHVNYPQ8iig&s" alt="">
+                    <h3 class="product-title">SMART-JACKET BETA X-1</h3>
+                    <p class="product-slogan">Терморегуляция на основе графена.</p>
+                    <div class="price-rating">
+                        <span class="product-price">999 ⚡</span>
+                        <span class="product-rating">⭐ 4.8</span>
+                    </div>
+                    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button>
+                </div>
+            </div>
+
+
+                <div class="product-info">
+                    <img src="https://cdn11.bigcommerce.com/s-oqfwjl/images/stencil/1280x1280/products/31963/230951/api9x2rbf__99836.1625612163.jpg?c=2" alt="">
+                    <h3 class="product-title">FUSION SNEAKERS 700</h3>
+                    <p class="product-slogan">Синхронизация с вашим биоритмом.</p>
+                    <div class="price-rating">
+                        <span class="product-price">599 ⚡</span>
+                        <span class="product-rating">⭐ 4.5</span>
+                    </div>
+                    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button>
+                </div>
+            </div>
+            
+
+                <div class="product-info">
+                    <img src="https://sc04.alicdn.com/kf/He61a4bac7b7941ebb294648fa88df0c6Z.jpg" alt="">
+                    <h3 class="product-title">LED SCARF PRO-LITE</h3>
+                    <p class="product-slogan">Программируемая эмоция для метавселенной.</p>
+                    <div class="price-rating">
+                        <span class="product-price">199 ⚡</span>
+                        <span class="product-rating">⭐ 4.9</span>
+                    </div>
+                    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button>
+                </div>
+            </div>
+
+                
+            </div>
+            
+            </section>
+
+        <section class="final-cta">
+            <h2>СОЗДАЙТЕ СВОЮ ОДЕЖДУ БУДУЩЕГО.</h2>
+            <button class="cta-button large-cta">КОНФИГУРАТОР</button>
+        </section>
+
+    </main>
+    
+    <div class="modal-overlay" id="cart-modal">
+        <div class="cart-modal-content">
+            <h2>Ваша Корзина 🛒</h2>
+            <div id="cart-items-list">
+                <p class="empty-cart-message">Корзина пока пуста...</p>
+            </div>
+            <div class="cart-summary">
+                <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+            </div>
+            <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+            <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

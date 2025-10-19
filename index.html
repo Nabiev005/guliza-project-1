@@ -1,0 +1,60 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWSHOP | Одежда Будущего</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">NEWSHOP</div>
+        <nav class="nav">
+            <a href="index.html" class="nav-item">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav-item">КАТАЛОГ</a>
+            <a href="collections.html" class="nav-item">КОЛЛЕКЦИИ</a>
+            <a href="about.html" class="nav-item">О НАС</a>
+            <a href="#" class="cart-icon">🛒</a>
+        </nav>
+    </header>
+
+
+    <div class="modal-overlay" id="cart-modal">
+    <div class="cart-modal-content">
+        <h2>Ваша Корзина 🛒</h2>
+        <div id="cart-items-list">
+            <p class="empty-cart-message">Корзина пока пуста...</p>
+        </div>
+        <div class="cart-summary">
+            <p>Общая сумма: <span id="cart-total-price">0</span> ⚡</p>
+        </div>
+        <button class="cta-button">Перейти к Оформлению (фальш.)</button>
+        <button class="close-modal-btn" id="close-cart-btn">Закрыть</button>
+    </div>
+</div>
+
+<div class="product-card" data-product-id="101" data-product-name="Smart-Jacket">
+    <button class="cta-button add-to-cart-btn">ДОБАВИТЬ В КОРЗИНУ</button> 
+</div>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>CODE YOUR STYLE</h1>
+                <p>Одежда с климат-контролем и нейро-интерфейсом.</p>
+                <button class="cta-button">ИССЛЕДОВАТЬ НОВИНКИ</button>
+            </div>
+            
+            <div class="hologram-container">
+                <img src="./WhatsApp Image 2025-10-19 at 166.14.21.jpeg" alt="">
+                <div class="product-model"></div>
+                <div class="hologra444m-glow"></div>
+                <div class="hologram-scan-line"></div>
+            </div>
+        </section>
+        
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
